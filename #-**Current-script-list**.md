@@ -1,12 +1,10 @@
-# **Current script list**
-
 ### Inputs:
 * [Custom Input Hook](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Custom-Input-Hook)
-* Fist Input Hook
-* Hud Input Hook
-* Weapon Input Hook
-* Movement Input Hook
-* Mouse Input Hook
+* Fist Input Hooks
+* Hud Input Hooks
+* Movement Input Hooks
+* Weapon Input Hooks
+* Mouse Movement Hook
 
 ### Map var comparers:
 * Map Bool Comparer
