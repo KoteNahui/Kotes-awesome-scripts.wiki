@@ -12,6 +12,7 @@
 * Map Bool Comparer
 * Map Float Comparer
 * Map Int Comparer
+* Map String Comparer
 
 ### Map var math operators:
 * Map Float Math Operator
