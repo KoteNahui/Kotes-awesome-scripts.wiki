@@ -21,11 +21,11 @@
 ### String stuff:
 * [Input Field To String Map Var](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Input-Field-To-String-Map-Var)
 * Map String Watcher
-* [Procedural Map Var Namer](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Procedural-Map-Var-Namer)
 
 ### Time stuff:
 * [Check If Cur Time In Range](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Check-If-Cur-time-In-Range)
 * [Current Time To String Map Var](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Current-Time-To-String-Map-Var)
 
-### Debug stuff:
+### Miscellaneous:
 * [Debug Log Printer](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Debug-Log-Printer)
+* [Procedural Map Var Namer](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Procedural-Map-Var-Namer)
