@@ -1,7 +1,7 @@
 # **Current script list**
 
 ### Inputs:
-* Custom Input Hook
+* [Custom Input Hook](https://github.com/KoteNahui/Kotes-awesome-scripts/wiki/Custom-Input-Hook)
 * Fist Input Hook
 * Hud Input Hook
 * Weapon Input Hook
@@ -25,3 +25,6 @@
 ### Time stuff:
 * Check If Cur Time In Range
 * Current Time To String Map Var
+
+### Debug stuff:
+* Debug Log Printer
