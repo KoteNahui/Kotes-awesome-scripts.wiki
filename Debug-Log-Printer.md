@@ -5,9 +5,7 @@
 
 **Example:** `Gwaa...   :   GwoawBool = True   From: 'Gwaaer'`
 
-
 ***
-
 
 ### *Include Variable*
 Includes _`:   Variable Name = VariableValue`_ section of full message. 
