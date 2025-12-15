@@ -20,3 +20,8 @@ Activated once _"Custom Key"_ has been released.
 ***
 
 <img width="452" height="383" alt="image" src="https://github.com/user-attachments/assets/80c10773-9d57-4fee-9e91-7afd271ae8ff" />
+
+## Methods
+
+### ChangeKeybind(KeyCode NewKey)
+Changes _"Custom key"_ to a new one.
